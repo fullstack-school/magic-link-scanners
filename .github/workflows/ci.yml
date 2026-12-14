@@ -1,0 +1,11 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  check:
+    permissions:
+      contents: read
+      issues: write
+    uses: fullstack-school/example-kit/.github/workflows/check.yml@v1

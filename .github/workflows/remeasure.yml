@@ -1,0 +1,14 @@
+# Every Monday, re-run the README's measured commands and open an issue if the output changed.
+name: remeasure
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+jobs:
+  remeasure:
+    permissions:
+      contents: read
+      issues: write
+    uses: fullstack-school/example-kit/.github/workflows/check.yml@v1
+    with:
+      mode: remeasure

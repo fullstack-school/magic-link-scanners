@@ -1,0 +1,23 @@
+{
+  "name": "magic-link-scanners",
+  "private": true,
+  "type": "module",
+  "description": "Magic links against email scanners: five scanner request patterns replayed against four sign-in designs, as tests.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.7"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts agents/run-*/test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check",
+    "format": "biome check --write",
+    "check": "npm run typecheck && npm run lint && npm test",
+    "matrix": "node scripts/matrix.ts"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@types/node": "24.19.4",
+    "typescript": "7.0.2"
+  }
+}

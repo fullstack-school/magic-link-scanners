@@ -1,0 +1,24 @@
+{
+  "name": "magic-link-scanners",
+  "title": "Magic link authentication: why the link expired before you clicked",
+  "article": "https://fullstack.school/magic-link-authentication/",
+  "measured": {
+    "on": "14 Dec 2026 · AMD EPYC 7B13 (8 vCPU) · Debian 13 · Node 24.23.0 · Claude Opus 5.5 in Claude Code · six runs",
+    "items": [
+      {
+        "value": "0 of 5",
+        "label": "scanner patterns a link that a GET redeems survives; each one leaves with the session"
+      },
+      {
+        "value": "6 of 6",
+        "label": "Claude Code runs that wrote a confirm page, each surviving 4 of the 5 patterns"
+      },
+      {
+        "value": "5 of 5",
+        "label": "patterns survived once the POST needs the asking browser’s cookie"
+      }
+    ]
+  },
+  "tryInXano": false,
+  "proves": "Five email-scanner request patterns replayed against four magic-link designs and six Claude Code versions: who still signs in."
+}

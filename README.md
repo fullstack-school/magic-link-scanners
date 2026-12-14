@@ -7,14 +7,14 @@ Five ways an email scanner opens a magic link before the person does, replayed a
 <!-- run compare -->
 ```console
 $ npm run matrix --silent
-design         head          get           get-follow    head-then-get clicks-button signs in
-get-redeems    ✖ stolen      ✖ stolen      ✖ stolen      ✖ stolen      ✖ stolen      0/5
-head-guard     ✔ ok          ✖ stolen      ✖ stolen      ✖ stolen      ✖ stolen      1/5
-confirm        ✔ ok          ✔ ok          ✔ ok          ✔ ok          ✖ stolen      4/5
-confirm-bound  ✔ ok          ✔ ok          ✔ ok          ✔ ok          ✔ ok          5/5
+design        HEAD     GET      follow   HEAD+GET button   ok
+get-redeems   ✖ stolen ✖ stolen ✖ stolen ✖ stolen ✖ stolen 0/5
+head-guard    ✔ ok     ✖ stolen ✖ stolen ✖ stolen ✖ stolen 1/5
+confirm       ✔ ok     ✔ ok     ✔ ok     ✔ ok     ✖ stolen 4/5
+confirm-bound ✔ ok     ✔ ok     ✔ ok     ✔ ok     ✔ ok     5/5
 ```
 
-`✖ stolen`: the scanner spent the link and got the session cookie, and the person's own click landed on "expired".
+Columns: HEAD, GET, GET following redirects, a HEAD then a second client's GET, and a browser that presses the button. `✖ stolen`: the scanner spent the link and got the session cookie, and the person's own click landed on "expired".
 
 ## What it shows
 
